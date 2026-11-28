@@ -1,6 +1,6 @@
 # The sharp ex-ante to ex-post gap in Bayesian persuasion
 
-[![Repository verification](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/pdf.yml) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571504.svg)](https://doi.org/10.5281/zenodo.24571504)
+[![Repository verification](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/pdf.yml) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571504.svg)](https://doi.org/10.5281/zenodo.24571504) [![Partial Lean verification](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/sharp-ex-ante-ex-post-persuasion/actions/workflows/lean.yml)
 
 With *m* convex constraints and a sender utility with two-point Jensen factor *M*, the largest possible ratio of ex-ante to ex-post optimal utility is **(*m*+1)/A₍ₘ₊₁₎**. Here Aₙ is the largest sum of leaf discounts M⁻ᵈ over full binary trees with *n* leaves. Balanced trees give the formula for 1 ≤ M ≤ 2, and combs give it for M ≥ 2. The same ratio is the sharp supremum for Lipschitz utilities.
 
@@ -30,3 +30,7 @@ The [recorded replay](verification/results/replay.txt) checks closed forms, Jens
 ## Cite
 
 DannyExperiments. *The sharp ex-ante to ex-post gap in Bayesian persuasion*. Version 1.0.0, 27 November 2026. [Version DOI](https://doi.org/10.5281/zenodo.24571504).
+
+## Partial Lean verification
+
+For any finite binary tree with rational branch weights in [0,1], the utility at the recursively pooled root dominates the recursively depth-discounted leaf score under the two-point utility inequality. [Scope, source and replay](formalization/README.md)
